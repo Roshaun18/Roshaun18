@@ -1,7 +1,9 @@
 <h1 align="center">HI, I'm Roshaun</h1>
 <h3 align="center">Computer Science Student | Full Stack Developer</h3>
 <p align="center">Passionate about building innovative solutions using Web Development </p>
+
 ---
+
 ## About Me
 
 - Interested in Full Stack Development and Software Engineering
