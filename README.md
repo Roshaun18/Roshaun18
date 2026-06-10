@@ -73,5 +73,5 @@ An AI-powered disaster management platform designed to assit emergency response 
 </p>
 
 ## Contact Me
-- LinkedIn :
+- LinkedIn : linkedin.com/in/roshaun-n-u
 
