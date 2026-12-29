@@ -1,77 +1,46 @@
-<h1 align="center">HI, I'm Roshaun</h1>
-<h3 align="center">Computer Science Student | Full Stack Developer</h3>
-<p align="center">Passionate about building innovative solutions using Web Development </p>
+# Hi, I'm Roshaun 👋
 
----
+**Computer Science Engineer | Full Stack Developer | AI Enthusiast**
+
+I build practical web applications and AI-powered solutions, with a strong interest in backend systems, API integration and problem-solving.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7c3aed?style=for-the-badge)](https://portfolio-theta-seven-3fchi74nxj.vercel.app/)
 
 ## About Me
 
-- Interested in Full Stack Development and Software Engineering
-- Exploring new Technologies
+- 💼 Developer Intern at **NetXD Software India Pvt. Ltd.**
+- 🎓 B.E. Computer Science and Engineering, Easwari Engineering College (2023–2027)
+- 🤖 Interested in AI applications, backend development and business intelligence
 
----
+## Tech Stack
 
-## Technical Skills
-
-### Languages
-- Python
-- Java
-- C/c++
-- Go
-
-### Web Development
-- React
-- HTML
-- CSS
-- JavaScript
-- Node.js
-- Angular
-
-### Database
-- MySQL
-- MongoDB
-
-### Tools & Platforms
-- Git & GitHub
-- Firebase
-- Vercel
-- PowerBI
+| Area | Technologies |
+| --- | --- |
+| Frontend | HTML, CSS, JavaScript, React, Angular, Tailwind CSS |
+| Backend | Python, Go, Firebase, REST APIs, Connect RPC |
+| Data and AI | Power BI, Machine Learning, Artificial Intelligence |
+| Tools | Git, GitHub, VS Code, Postman, MongoDB Compass |
 
 ## Featured Projects
 
-### VelaiNow
-A Hyperlocal Job-Matching Platform connecting skilled workers with clients through location-based matching.
+| Project | Description |
+| --- | --- |
+| **VelaiNow** | Location-based job discovery and hiring platform |
+| **ResQ** | AI-driven seismic response system using machine learning predictions |
+| **RAG-DTS** | Research on Retrieval-Augmented Generation and decision support |
+| **Expense Tracker** | App for recording and tracking expenses |
+| [**Trelanz**](https://trelanz.com) | Website for an end-to-end recruitment firm |
+| [**Poongulam School of Layam**](https://poongulam-school-of-layam.web.app) | Website for a percussion and vocal music school |
 
-**Tech Stack:** React, Firebase, Leaflet, Tailwind CSS
+## Achievements and Certifications
+
+- 🏅 NPTEL Introduction to IoT: 91%, Top 5%
+- 🏆 Hackathon finalist with ResQ
+- 📄 Research paper: RAG-DTS
+- 📜 Cisco: Networking certifications and Introduction to AI
+- 📜 Infosys Springboard: Introduction to Business Intelligence
+- 📜 Coursera: Brand Marketing and SEO
 
 ---
 
-### ResQ
-An AI-powered disaster management platform designed to assit emergency response teams with damage assessment, casuality estimation, and resource allocation.
-
-**Tech Stack:** Flask, SQLite, Random Forest
-
----
-
-## Leadership & Activities 
-- Hospitality Executive - ACE Club
-
----
-
-## GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Roshaun18&show_icons=true&theme=tokyonight"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Roshaun18&theme=tokyonight"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Roshaun18&layout=compact&theme=tokyonight"/>
-</p>
-
-## Contact Me
-- LinkedIn : linkedin.com/in/roshaun-n-u
-
+⭐ Thanks for visiting. I'm always glad to talk about ideas and collaborations.
