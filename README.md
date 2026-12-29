@@ -4,7 +4,7 @@
 
 I build practical web applications and AI-powered solutions, with a strong interest in backend systems, API integration and problem-solving.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7c3aed?style=for-the-badge)](https://portfolio-theta-seven-3fchi74nxj.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7c3aed?style=for-the-badge)](https://portfolio-roshaunnu.vercel.app/)
 
 ## About Me
 
